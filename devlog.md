@@ -16,3 +16,11 @@ Constraints: avoid_shift, avoid_workstation, min/max per workstation, no idle
 workstations in schedule.
 
 Plan for this session: implement plan/1 and helper predicates in plan.pl.
+
+## 2026-05-10 5:43 PM
+
+Finished implementing plan.pl today and wrote 5 predicates.
+
+The hardest part was figuring out why it kept timing out. My first approach
+tried assigning employees to shifts one by one, fixed it by deciding how many employees 
+go to each workstation first.
