@@ -25,7 +25,7 @@ The hardest part was figuring out why it kept timing out. My first approach
 tried assigning employees to shifts one by one, fixed it by deciding how many employees 
 go to each workstation first.
 
-## 2026-05-10 8:45 PM
+## 2026-05-10 8:04 PM
 
 Finished the project. plan.pl is complete and tested against all 5 sample 
 inputs. Example 2 correctly returns false. All others find a valid plan.
