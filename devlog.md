@@ -24,3 +24,9 @@ Finished implementing plan.pl today and wrote 5 predicates.
 The hardest part was figuring out why it kept timing out. My first approach
 tried assigning employees to shifts one by one, fixed it by deciding how many employees 
 go to each workstation first.
+
+## 2026-05-10 8:45 PM
+
+Finished the project. plan.pl is complete and tested against all 5 sample 
+inputs. Example 2 correctly returns false. All others find a valid plan.
+Added README. Going to zip and submit now.
